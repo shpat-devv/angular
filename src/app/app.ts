@@ -7,15 +7,11 @@ import { Home } from "./home/home";
   imports: [Home],
   template: `
     <main>
-      <header class="brand-name">
-        <img class="brand-logo" src="/public/logo.svg" />
-      </header>
       <section class="content">
         <app-home />
       </section>
     </main>
   `,
-  styleUrl: "./app.css",
 })
 export class App {
   title = "homes";

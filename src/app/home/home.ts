@@ -1,37 +1,38 @@
 import { Component } from "@angular/core";
 
-import { HousingLocation } from "../housing-location/housing-location";
-import { HousingLocationInfo } from "../housinglocation";
+import {Card} from "../card/card";
 
 @Component({
-  imports: [HousingLocation],
+  imports: [Card],
   selector: "app-home",
   styleUrl: "./home.css",
   template: `
-    <section>
-      <form>
-        <input type="text" placeholder="Filter by city" />
-        <button class="primary" type="button">Search</button>
-      </form>
-    </section>
-    <section class="results">
-      <app-housing-location
-        [houseingLocation]="housingLocation"
-      ></app-housing-location>
+    <section class="main">
+      <div class="curtains">
+        <button
+          type="button" class="left-curtain"
+          [hidden]="leftCurtainOpened"
+          (click)="leftCurtainOpened = true && rightCurtainOpened = true"
+          >Open</button>
+        <button
+          type="button" class="right-curtain"
+          [hidden]="rightCurtainOpened"
+          (click)="rightCurtainOpened = true && leftCurtainOpened = true"
+        >Me</button>
+        <app-card
+        [card]="bdayCard"
+        [hidden]="!leftCurtainOpened || !rightCurtainOpened"
+      ></app-card>
+      </div>
     </section>
   `,
 })
 export class Home {
-  readonly baseUrl = "https://angular.dev/assets/images/tutorials/common";
-
-  housingLocation: HousingLocationInfo = {
-    id: 9999,
-    name: "Test Home",
-    city: "Test City",
-    state: "ST",
-    photo: `${this.baseUrl}/example-house.jpg`,
-    availableUnits: 99,
-    wifi: true,
-    landry: false,
+  leftCurtainOpened = false;
+  rightCurtainOpened = false;
+  bdayCard = {
+    for: "Johana",
+    message: "Hopefully you turn 100000 years old, Happy Birthday!",
+    imageUrl: "/public/jeff-da-killa.jpg",
   };
 }
