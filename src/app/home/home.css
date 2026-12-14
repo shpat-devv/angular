@@ -27,3 +27,32 @@
     background: repeating-linear-gradient(90deg, #9c27b0, #9c27b0 1.5rem, #7b1fa2 1.5rem, #7b1fa2 3rem);
 }
 
+
+.left-curtain, .right-curtain {
+    font-family: 'Press Start 2P', monospace;
+    border-radius: 0;
+}
+
+.balloons {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 100;
+}
+
+.balloon {
+    position: absolute;
+    top: -6rem;
+    width: 3.5rem;
+    height: 6rem;
+    animation-name: drop;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes drop {
+    0%   { transform: translate(0, 0); }
+    50%  { transform: translate(1rem, 55vh); }
+    100% { transform: translate(0, calc(100vh + 6rem)); }
+}

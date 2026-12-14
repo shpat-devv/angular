@@ -1,11 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
 * {
   margin: 0;
   padding: 0;
 }
 
 body {
-  font-family: 'Be Vietnam Pro', sans-serif;
+  font-family: 'Press Start 2P', monospace;
+  background: #000 url('/public/fnaf.webp') center / cover no-repeat fixed;
+  image-rendering: pixelated;
 }
 :root {
   --primary-color: #605DC8;
@@ -14,10 +15,20 @@ body {
   --shadow-color: #E8E8E8;
 }
 
-button.primary {
-  padding: 10px;
-  border: solid 1px var(--primary-color);
-  background: var(--primary-color);
-  color: white;
-  border-radius: 8px;
+button {
+  font-family: inherit;
+}
+
+.music-toggle {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  padding: 0.6rem 0.8rem;
+  border: 3px solid #fff;
+  background: #000;
+  color: #fff;
+  font-size: 0.7rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #7b1fa2;
 }

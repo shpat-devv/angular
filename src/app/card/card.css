@@ -4,7 +4,7 @@
     min-width: 100vh;
     box-sizing: border-box;
     background: linear-gradient(135deg, #fff1c7, #ffe1ec 48%, #e5e2ff);
-    font-family: system-ui, sans-serif;
+    font-family: 'Press Start 2P', monospace;
 }
 
 .card {
@@ -14,9 +14,7 @@
     min-height: 100svh;
     padding: clamp(1.25rem, 5vw, 4rem);
     box-sizing: border-box;
-    border: 1px solid rgb(255 255 255 / 80%);
-    border-radius: clamp(1rem, 3vw, 2rem);
-    background: rgb(255 255 255 / 90%);
+    background: rgb(0 0 0 / 55%);
     box-shadow: 0 1.25rem 3.5rem rgb(70 47 105 / 18%);
     text-align: center;
     display: flex;
@@ -28,15 +26,16 @@
 }
 
 .eyebrow {
-    color: #8857bd;
-    font-size: 4rem;
+    color: #fdd835;
+    font-size: 3rem;
+    text-shadow: 4px 4px 0 #7b1fa2;
     font-weight: 800;
     text-transform: uppercase;
 }
 
 h1 {
     margin: 0 0 1.25rem;
-    color: #392957;
+    color: #fff;
     font-size: clamp(2rem, 8vw, 2.7rem);
     line-height: 1.1;
 }
@@ -46,15 +45,16 @@ img {
     width: min(100%, 42rem);
     max-height: min(45vh, 30rem);
     margin: 0 auto 1.25rem;
-    border-radius: 1.15rem;
+    border: 4px solid #fff;
     object-fit: cover;
 }
 
 .message {
     margin: 0;
-    color: #594d68;
-    font-size: 1.05rem;
-    line-height: 1.65;
+    color: #fff;
+    font-family: 'VT323', monospace;
+    font-size: 1.8rem;
+    line-height: 1.3;
     max-width: 42rem;
 }
 
@@ -73,6 +73,6 @@ img {
 }
 
 @media (max-width: 600px) {
-    .eyebrow { font-size: 2.5rem; }
-    h1 { font-size: 2rem; }
+    .eyebrow { font-size: 1.5rem; }
+    h1 { font-size: 1.25rem; }
 }
